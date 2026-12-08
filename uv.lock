@@ -568,7 +568,7 @@ dev = [
 requires-dist = [
     { name = "pandas", specifier = "==3.1.1" },
     { name = "pandera", specifier = "==0.36.0" },
-    { name = "xlwings", specifier = "==0.37.11" },
+    { name = "xlwings", specifier = "==0.37.16" },
 ]
 
 [package.metadata.requires-dev]
@@ -682,22 +682,22 @@ wheels = [
 
 [[package]]
 name = "xlwings"
-version = "0.37.11"
+version = "0.37.16"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appscript", marker = "sys_platform == 'darwin'" },
     { name = "psutil", marker = "sys_platform == 'darwin'" },
     { name = "pywin32", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fd/6c/fa67dfd25805a879371b0be8f7fa59b962c3200c961430df9a4e9605ba19/xlwings-0.37.11.tar.gz", hash = "sha256:2e328d5d623b7ccc328ac61c120af95078d7326533341d7aa5971b46092779e2", size = 2767108, upload-time = "2026-11-19T10:58:06.879Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/86/83/e797b89dc4fbb569112e6877c8c299aae056f631cd606b982d328345dbce/xlwings-0.37.16.tar.gz", hash = "sha256:7e5726f1d8b84336807b2c97de8e22024f49f827145c3ead090dafe8e4d7419e", size = 2788693, upload-time = "2026-12-02T11:19:58.846Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/ed/432e53b9e2d0315cd5b43345c9932181ea34c43583a857f56f751349cf5c/xlwings-0.37.11-cp315-cp315-macosx_10_12_x86_64.whl", hash = "sha256:5bd2f1d3898d481ca4ea01795c5573c2f18da550781d7b311609189f80bf1330", size = 1505878, upload-time = "2026-11-19T10:57:53.057Z" },
-    { url = "https://files.pythonhosted.org/packages/e8/00/0b13afae91e02f1a3f478527fae68568a7b3e1e535af207ec436c791f880/xlwings-0.37.11-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:820350c6e860c56e204f9bd5bbad89f7dd0406702f1e53843037fe318da1ca01", size = 1496255, upload-time = "2026-11-19T10:57:54.539Z" },
-    { url = "https://files.pythonhosted.org/packages/6c/93/154ed28d59570f6695a2917b1383831a80c3f3595a345e6e279325fe575e/xlwings-0.37.11-cp315-cp315-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:10b5b2375bc8116a2e89802ecf78eb9bf9c599344f38e1eaed7ffd54788bb8e0", size = 1555139, upload-time = "2026-11-19T10:57:55.94Z" },
-    { url = "https://files.pythonhosted.org/packages/e1/e9/be45456de9544dbfc5c05e6da7b76482e895e25c4c5f58a5bcdb7882d152/xlwings-0.37.11-cp315-cp315-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:c05ca0436c7d926d1dd377410ae0c1dc5544cffaaaffc7d94062e42f1b6af7a8", size = 1552944, upload-time = "2026-11-19T10:57:57.46Z" },
-    { url = "https://files.pythonhosted.org/packages/20/bd/4fc4fa4aa0a53f3eca478134ea6e1c70c15639bcc7fecb751daa6786c5f9/xlwings-0.37.11-cp315-cp315-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:aabaa9bf020c77938f82cae66f1e1d2f6d064edec7dc282afa6f420302cc5d3d", size = 1557652, upload-time = "2026-11-19T10:57:59.203Z" },
-    { url = "https://files.pythonhosted.org/packages/bb/d5/4a98fbf0da02002e3363e1f7a29a1b6002daf239b2c4c892d6fa98496266/xlwings-0.37.11-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:a966e7f23577dff40a6f124e58bd3e9a3a232df8e3200abe064f8b523aaa5e6f", size = 1733185, upload-time = "2026-11-19T10:58:00.65Z" },
-    { url = "https://files.pythonhosted.org/packages/c8/e4/441c246d94e063bec8de7821747e3140031e1deaf0141e29b07dd9d1995a/xlwings-0.37.11-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:398350258669bff14a135ac80d0dbc14bc5e29b8a6b3f15c4f9cb6e273eab91d", size = 1768091, upload-time = "2026-11-19T10:58:02.198Z" },
-    { url = "https://files.pythonhosted.org/packages/1c/66/698655359256b3e1ecf278221d868ed73728633c497729640b23d3d0e1d1/xlwings-0.37.11-cp315-cp315-win_amd64.whl", hash = "sha256:95b582d9804436aab68b1842dafbbf62d69b687e7a6b6a6702a10a9efe55eca4", size = 1720137, upload-time = "2026-11-19T10:58:03.917Z" },
-    { url = "https://files.pythonhosted.org/packages/16/9d/0fdd9f9f22c79ecfc360e5fcb3cd522b6fee1ae30ab4f7107fe6ddbf93bf/xlwings-0.37.11-py3-none-any.whl", hash = "sha256:be1d8b1273132e0b6727767e91b18ca620c78e551224d9790fa984aa2e10ebaf", size = 829695, upload-time = "2026-11-19T10:58:05.408Z" },
+    { url = "https://files.pythonhosted.org/packages/42/f5/16fe3b0a2aa91fd423585282ebeb3361e060656f88dd54177bc1db598d1c/xlwings-0.37.16-cp315-cp315-macosx_10_12_x86_64.whl", hash = "sha256:552b6a36963963396a360778b3b04cfa2d822daa006b1dcb69f3fe42e711c37c", size = 1519987, upload-time = "2026-12-02T11:19:45.26Z" },
+    { url = "https://files.pythonhosted.org/packages/71/ac/ce1af167a7ec92f71e175c28ec9b7f652cda3897b2e24b999b3f2bd0e10b/xlwings-0.37.16-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:9d6876fb1170e4a08ee57b4763c2df8e1d0faba0c993960f3d9122466b39224d", size = 1510391, upload-time = "2026-12-02T11:19:46.605Z" },
+    { url = "https://files.pythonhosted.org/packages/e5/c3/ceb06301b2ba1e1801ac8686a0a105aaaa3b26b485fb7282c8e1a2d8cc42/xlwings-0.37.16-cp315-cp315-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:160b12a0920b9ce4da17b49fc93aefb698b2f6da5e0ded7a4e00a82cb81d4e11", size = 1569915, upload-time = "2026-12-02T11:19:48.06Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/45/0165d791c0cbe09fae870b5774a98bb0317db5c371aeb97874d4d6fff1a5/xlwings-0.37.16-cp315-cp315-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:eb47ae233b0e6a40d13e3cd2d6eed1b9b4e2e95eaece97375b1fa2ab1c9c5463", size = 1567525, upload-time = "2026-12-02T11:19:49.581Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/67/0097f2ec60f43252efe6b27307263bf76540f8938cc5c658ce26142047fb/xlwings-0.37.16-cp315-cp315-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:4b0b8e7108e282ac29ada94c86adbae7f9735b43c076e61d74de852c13671200", size = 1571978, upload-time = "2026-12-02T11:19:51.115Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/02/ac460a4f684077f364f47b7385f9307885c7cc6b34419460c9d6d9d3346b/xlwings-0.37.16-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:00fc067dc86eed26571ea28921591ef10ba0a6017b3e9ac8f2ed6724da307f9d", size = 1747613, upload-time = "2026-12-02T11:19:52.505Z" },
+    { url = "https://files.pythonhosted.org/packages/d9/47/ab85cc4918106e6e0d3a476622b93c789df5c12226b624dbb21a7f368ce5/xlwings-0.37.16-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:7c754441eb8263e36a0997dd12705b67caad5e4b42d5a10d608ed86c617b7e7a", size = 1782467, upload-time = "2026-12-02T11:19:54.244Z" },
+    { url = "https://files.pythonhosted.org/packages/30/32/b165fce982e85c641203adb0dfc48f4bb4bdbcfc9e723c5dc4f15600128c/xlwings-0.37.16-cp315-cp315-win_amd64.whl", hash = "sha256:6784ac028c93d9d343203ee6e7a9f82404508e791b70eac7281da9050cebab2e", size = 1734675, upload-time = "2026-12-02T11:19:55.914Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/b7/b37417668de6e3fd32bb3ea7108a86cfd583621631397755b2640f9a0ad2/xlwings-0.37.16-py3-none-any.whl", hash = "sha256:a1f92c9a365f5ac65e47eeb7865d531e6c8529f740334f8392d139a5aed4ede0", size = 844098, upload-time = "2026-12-02T11:19:57.527Z" },
 ]
