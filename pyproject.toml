@@ -3,7 +3,7 @@ name = "stonks"
 version = "0.0.0"
 requires-python = "==3.15.2"
 dependencies = [
-  "pandas==3.1.1",
+  "pandas==3.1.2",
   "xlwings==0.37.11",
   "pandera==0.36.0",
 ]
